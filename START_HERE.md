@@ -10,6 +10,8 @@ Use R 4.1.0 or newer. In R or RStudio, run:
 install.packages(c("drc", "dplyr", "ggplot2", "readr", "scales", "tibble"))
 ```
 
+If you are working in a managed environment with limited installation permissions, consider our [R user-library bootstrap for Jupyter](https://github.com/CDCgov/r-jupyter-user-lib-bootstrap). It helps Jupyter users install R packages in a user-specific library and can be adapted for other R environments.
+
 ## 2. Keep the repository structure intact
 
 The default example expects this layout:
