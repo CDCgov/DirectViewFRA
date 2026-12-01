@@ -1,6 +1,8 @@
 # Input files
 
-DirectViewFRA reads comma-separated value files. Column names are normalized to lowercase underscore form, and several common aliases are accepted.
+DirectViewFRA reads comma-separated value files. Column names are normalized to lowercase underscore form, and several common aliases are accepted.  
+
+Prepare input data using one of three approaches: manually create a CSV containing counts and metadata; join counts and lookup metadata externally and supply the combined CSV; or supply separate counts and lookup CSVs for the R workflow to join automatically. Choose the approach that best suits your laboratory’s setup and the number of plates processed.
 
 ## Required raw-count CSV
 
